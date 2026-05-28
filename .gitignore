@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*
+!.env.example
+database.sqlite
+CREDENZIALI_UTENTI_MVP.txt
+package.json (to be updated)
+*.log
+.DS_Store

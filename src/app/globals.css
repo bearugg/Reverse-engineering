@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background-color: #fdf8f5;
+}
+
+body {
+  @apply font-body text-slate-800 bg-[#f9f6f2];
+}
+
+a {
+  @apply text-primary hover:text-primary/80 transition-colors;
+}
+
+.section-title {
+  @apply font-heading text-3xl md:text-4xl text-slate-900;
+}
+
+.card-hover {
+  @apply transition duration-200 hover:-translate-y-1 hover:shadow-card;
+}
+
+/* Animazioni per mobile search */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slideDown {
+  animation: slideDown 0.3s ease-out;
+}
